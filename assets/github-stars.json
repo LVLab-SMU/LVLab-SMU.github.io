@@ -1,345 +1,345 @@
 {
-  "updatedAt": "2026-11-28T20:18:12.636Z",
+  "updatedAt": "2026-11-29T07:40:52.863Z",
   "repositories": {
     "aaronhuang-778/mc-moe": {
       "count": 79,
-      "updatedAt": "2026-11-28T20:18:12.636Z"
+      "updatedAt": "2026-11-29T07:40:52.863Z"
     },
     "agibottech/genie-envisioner": {
       "count": 593,
-      "updatedAt": "2026-11-28T20:18:12.636Z"
+      "updatedAt": "2026-11-29T07:40:52.863Z"
     },
     "agibottech/genie-envisioner-v1": {
       "count": 593,
-      "updatedAt": "2026-11-28T20:18:12.636Z"
+      "updatedAt": "2026-11-29T07:40:52.863Z"
     },
     "baai-agents/cradle": {
       "count": 2606,
-      "updatedAt": "2026-11-28T20:18:12.636Z"
+      "updatedAt": "2026-11-29T07:40:52.863Z"
     },
     "bingreeky/agentracer": {
       "count": 114,
-      "updatedAt": "2026-11-28T20:18:12.636Z"
+      "updatedAt": "2026-11-29T07:40:52.863Z"
     },
     "bingreeky/gmemory": {
       "count": 291,
-      "updatedAt": "2026-11-28T20:18:12.636Z"
+      "updatedAt": "2026-11-29T07:40:52.863Z"
     },
     "bingreeky/jit": {
       "count": 580,
-      "updatedAt": "2026-11-28T20:18:12.636Z"
+      "updatedAt": "2026-11-29T07:40:52.863Z"
     },
     "bingreeky/memgen": {
       "count": 430,
-      "updatedAt": "2026-11-28T20:18:12.636Z"
+      "updatedAt": "2026-11-29T07:40:52.863Z"
     },
     "bingreeky/opd-evolver": {
       "count": 50,
-      "updatedAt": "2026-11-28T20:18:12.636Z"
+      "updatedAt": "2026-11-29T07:40:52.863Z"
     },
     "carbonaraa/tsa-maml": {
       "count": 8,
-      "updatedAt": "2026-11-28T20:18:12.636Z"
+      "updatedAt": "2026-11-29T07:40:52.863Z"
     },
     "chocowu/setok-web": {
       "count": 0,
-      "updatedAt": "2026-11-28T20:18:12.636Z"
+      "updatedAt": "2026-11-29T07:40:52.863Z"
     },
     "christian42mmreason/activationreplay": {
       "count": 27,
-      "updatedAt": "2026-11-28T20:18:12.636Z"
+      "updatedAt": "2026-11-29T07:40:52.863Z"
     },
     "cua-framework/agents": {
       "count": 35,
-      "updatedAt": "2026-11-28T20:18:12.636Z"
+      "updatedAt": "2026-11-29T07:40:52.863Z"
     },
     "doc-doc/covgt": {
       "count": 20,
-      "updatedAt": "2026-11-28T20:18:12.636Z"
+      "updatedAt": "2026-11-29T07:40:52.863Z"
     },
     "dongsky/few-shot-vit": {
       "count": 48,
-      "updatedAt": "2026-11-28T20:18:12.636Z"
+      "updatedAt": "2026-11-29T07:40:52.863Z"
     },
     "dongsky/lpt": {
       "count": 56,
-      "updatedAt": "2026-11-28T20:18:12.636Z"
+      "updatedAt": "2026-11-29T07:40:52.863Z"
     },
     "gen-verse/recuris": {
       "count": 279,
-      "updatedAt": "2026-11-28T20:18:12.636Z"
+      "updatedAt": "2026-11-29T07:40:52.863Z"
     },
     "gorilla-lab-scut/padt": {
       "count": 167,
-      "updatedAt": "2026-11-28T20:18:12.636Z"
+      "updatedAt": "2026-11-29T07:40:52.863Z"
     },
     "ha-lins/geml-mdg": {
       "count": 34,
-      "updatedAt": "2026-11-28T20:18:12.636Z"
+      "updatedAt": "2026-11-29T07:40:52.863Z"
     },
     "ha-lins/pgcl": {
       "count": 25,
-      "updatedAt": "2026-11-28T20:18:12.636Z"
+      "updatedAt": "2026-11-29T07:40:52.863Z"
     },
     "holmeswww/ppogan": {
       "count": 25,
-      "updatedAt": "2026-11-28T20:18:12.636Z"
+      "updatedAt": "2026-11-29T07:40:52.863Z"
     },
     "hsj576/griffin": {
       "count": 21,
-      "updatedAt": "2026-11-28T20:18:12.636Z"
+      "updatedAt": "2026-11-29T07:40:52.863Z"
     },
     "invertedforest/drawmotion": {
       "count": 18,
-      "updatedAt": "2026-11-28T20:18:12.636Z"
+      "updatedAt": "2026-11-29T07:40:52.863Z"
     },
     "javisverse/javisgpt": {
       "count": 80,
-      "updatedAt": "2026-11-28T20:18:12.636Z"
+      "updatedAt": "2026-11-29T07:40:52.863Z"
     },
     "jiahaolu97/poison-splat": {
       "count": 78,
-      "updatedAt": "2026-11-28T20:18:12.636Z"
+      "updatedAt": "2026-11-29T07:40:52.863Z"
     },
     "jins7/latentevolve": {
       "count": 27,
-      "updatedAt": "2026-11-28T20:18:12.636Z"
+      "updatedAt": "2026-11-29T07:40:52.863Z"
     },
     "jliu4ai/capo": {
       "count": 4,
-      "updatedAt": "2026-11-28T20:18:12.636Z"
+      "updatedAt": "2026-11-29T07:40:52.863Z"
     },
     "jliu4ai/fewclip": {
       "count": 1,
-      "updatedAt": "2026-11-28T20:18:12.636Z"
+      "updatedAt": "2026-11-29T07:40:52.863Z"
     },
     "jliu4ai/npiseg3d": {
       "count": 6,
-      "updatedAt": "2026-11-28T20:18:12.636Z"
+      "updatedAt": "2026-11-29T07:40:52.863Z"
     },
     "juntaojianggavin/m3cotbench": {
       "count": 32,
-      "updatedAt": "2026-11-28T20:18:12.636Z"
+      "updatedAt": "2026-11-29T07:40:52.863Z"
     },
     "kanaboon1/memgen": {
       "count": 430,
-      "updatedAt": "2026-11-28T20:18:12.636Z"
+      "updatedAt": "2026-11-29T07:40:52.863Z"
     },
     "ltzheng/agent-studio": {
       "count": 232,
-      "updatedAt": "2026-11-28T20:18:12.636Z"
+      "updatedAt": "2026-11-29T07:40:52.863Z"
     },
     "lv-nus/sfi": {
       "count": 19,
-      "updatedAt": "2026-11-28T20:18:12.636Z"
+      "updatedAt": "2026-11-29T07:40:52.863Z"
     },
     "lvkailin0118/touchthinker": {
       "count": 16,
-      "updatedAt": "2026-11-28T20:18:12.636Z"
+      "updatedAt": "2026-11-29T07:40:52.863Z"
     },
     "lvlab-smu/hps": {
       "count": 2,
-      "updatedAt": "2026-11-28T20:18:12.636Z"
+      "updatedAt": "2026-11-29T07:40:52.863Z"
     },
     "lyl1015/jarvisart": {
       "count": 881,
-      "updatedAt": "2026-11-28T20:18:12.636Z"
+      "updatedAt": "2026-11-29T07:40:52.863Z"
     },
     "m-e-agi-lab/muddit": {
       "count": 126,
-      "updatedAt": "2026-11-28T20:18:12.636Z"
+      "updatedAt": "2026-11-29T07:40:52.863Z"
     },
     "memoavatar/memo": {
       "count": 1072,
-      "updatedAt": "2026-11-28T20:18:12.636Z"
+      "updatedAt": "2026-11-29T07:40:52.863Z"
     },
     "ming1993li/instant3dcodes": {
       "count": 97,
-      "updatedAt": "2026-11-28T20:18:12.636Z"
+      "updatedAt": "2026-11-29T07:40:52.863Z"
     },
     "mrsecant/omnivta": {
       "count": 62,
-      "updatedAt": "2026-11-28T20:18:12.636Z"
+      "updatedAt": "2026-11-29T07:40:52.863Z"
     },
     "nblt/f-sam": {
       "count": 37,
-      "updatedAt": "2026-11-28T20:18:12.636Z"
+      "updatedAt": "2026-11-29T07:40:52.863Z"
     },
     "nus-project/landmark-of-medical-agent": {
       "count": 187,
-      "updatedAt": "2026-11-28T20:18:12.636Z"
+      "updatedAt": "2026-11-29T07:40:52.863Z"
     },
     "path2generalist/general-level": {
       "count": 22,
-      "updatedAt": "2026-11-28T20:18:12.636Z"
+      "updatedAt": "2026-11-29T07:40:52.863Z"
     },
     "potato-kitty/easyinv": {
       "count": 14,
-      "updatedAt": "2026-11-28T20:18:12.636Z"
+      "updatedAt": "2026-11-29T07:40:52.863Z"
     },
     "qiuboxiang/robocerebra": {
       "count": 79,
-      "updatedAt": "2026-11-28T20:18:12.636Z"
+      "updatedAt": "2026-11-29T07:40:52.863Z"
     },
     "ryanchenyn/ivebench": {
       "count": 79,
-      "updatedAt": "2026-11-28T20:18:12.636Z"
+      "updatedAt": "2026-11-29T07:40:52.863Z"
     },
     "sail-sg/adan": {
       "count": 826,
-      "updatedAt": "2026-11-28T20:18:12.636Z"
+      "updatedAt": "2026-11-29T07:40:52.863Z"
     },
     "sail-sg/clot": {
       "count": 327,
-      "updatedAt": "2026-11-28T20:18:12.636Z"
+      "updatedAt": "2026-11-29T07:40:52.863Z"
     },
     "sail-sg/consistent3d": {
       "count": 82,
-      "updatedAt": "2026-11-28T20:18:12.636Z"
+      "updatedAt": "2026-11-29T07:40:52.863Z"
     },
     "sail-sg/dualformer": {
       "count": 32,
-      "updatedAt": "2026-11-28T20:18:12.636Z"
+      "updatedAt": "2026-11-29T07:40:52.863Z"
     },
     "sail-sg/editanything": {
       "count": 3421,
-      "updatedAt": "2026-11-28T20:18:12.636Z"
+      "updatedAt": "2026-11-29T07:40:52.863Z"
     },
     "sail-sg/iformer": {
       "count": 248,
-      "updatedAt": "2026-11-28T20:18:12.636Z"
+      "updatedAt": "2026-11-29T07:40:52.863Z"
     },
     "sail-sg/inceptionnext": {
       "count": 354,
-      "updatedAt": "2026-11-28T20:18:12.636Z"
+      "updatedAt": "2026-11-29T07:40:52.863Z"
     },
     "sail-sg/mdt": {
       "count": 597,
-      "updatedAt": "2026-11-28T20:18:12.636Z"
+      "updatedAt": "2026-11-29T07:40:52.863Z"
     },
     "sail-sg/metaformer": {
       "count": 504,
-      "updatedAt": "2026-11-28T20:18:12.636Z"
+      "updatedAt": "2026-11-29T07:40:52.863Z"
     },
     "sail-sg/mugs": {
       "count": 85,
-      "updatedAt": "2026-11-28T20:18:12.636Z"
+      "updatedAt": "2026-11-29T07:40:52.863Z"
     },
     "sail-sg/poolformer": {
       "count": 1367,
-      "updatedAt": "2026-11-28T20:18:12.636Z"
+      "updatedAt": "2026-11-29T07:40:52.863Z"
     },
     "sail-sg/ptp": {
       "count": 149,
-      "updatedAt": "2026-11-28T20:18:12.636Z"
+      "updatedAt": "2026-11-29T07:40:52.863Z"
     },
     "sail-sg/scalelong": {
       "count": 50,
-      "updatedAt": "2026-11-28T20:18:12.636Z"
+      "updatedAt": "2026-11-29T07:40:52.863Z"
     },
     "sail-sg/slrla-optimizer": {
       "count": 3,
-      "updatedAt": "2026-11-28T20:18:12.636Z"
+      "updatedAt": "2026-11-29T07:40:52.863Z"
     },
     "sail-sg/vgt": {
       "count": 49,
-      "updatedAt": "2026-11-28T20:18:12.636Z"
+      "updatedAt": "2026-11-29T07:40:52.863Z"
     },
     "sail-sg/win": {
       "count": 8,
-      "updatedAt": "2026-11-28T20:18:12.636Z"
+      "updatedAt": "2026-11-29T07:40:52.863Z"
     },
     "salesforce/comparison_sgd_adam": {
       "count": 4,
-      "updatedAt": "2026-11-28T20:18:12.636Z"
+      "updatedAt": "2026-11-29T07:40:52.863Z"
     },
     "salesforce/pcl": {
       "count": 604,
-      "updatedAt": "2026-11-28T20:18:12.636Z"
+      "updatedAt": "2026-11-29T07:40:52.863Z"
     },
     "salesforce/pr-darts": {
       "count": 11,
-      "updatedAt": "2026-11-28T20:18:12.636Z"
+      "updatedAt": "2026-11-29T07:40:52.863Z"
     },
     "showlab/awesome-mllm-hallucination": {
-      "count": 1049,
-      "updatedAt": "2026-11-28T20:18:12.636Z"
+      "count": 1047,
+      "updatedAt": "2026-11-29T07:40:52.863Z"
     },
     "showlab/lova3": {
       "count": 90,
-      "updatedAt": "2026-11-28T20:18:12.636Z"
+      "updatedAt": "2026-11-29T07:40:52.863Z"
     },
     "sike-wang/low-bit-shampoo": {
       "count": 13,
-      "updatedAt": "2026-11-28T20:18:12.636Z"
+      "updatedAt": "2026-11-29T07:40:52.863Z"
     },
     "skyworkai/gamba": {
       "count": 166,
-      "updatedAt": "2026-11-28T20:18:12.636Z"
+      "updatedAt": "2026-11-29T07:40:52.863Z"
     },
     "skyworkai/moe-plus-plus": {
       "count": 281,
-      "updatedAt": "2026-11-28T20:18:12.636Z"
+      "updatedAt": "2026-11-29T07:40:52.863Z"
     },
     "skyworkai/moh": {
       "count": 312,
-      "updatedAt": "2026-11-28T20:18:12.636Z"
+      "updatedAt": "2026-11-29T07:40:52.863Z"
     },
     "tacforesight/tacforesight": {
       "count": 33,
-      "updatedAt": "2026-11-28T20:18:12.636Z"
+      "updatedAt": "2026-11-29T07:40:52.863Z"
     },
     "viiika/meissonic": {
       "count": 348,
-      "updatedAt": "2026-11-28T20:18:12.636Z"
+      "updatedAt": "2026-11-29T07:40:52.863Z"
     },
     "wang-chaoyang/refldmseg": {
       "count": 23,
-      "updatedAt": "2026-11-28T20:18:12.636Z"
+      "updatedAt": "2026-11-29T07:40:52.863Z"
     },
     "xiarho/madm": {
       "count": 20,
-      "updatedAt": "2026-11-28T20:18:12.636Z"
+      "updatedAt": "2026-11-29T07:40:52.863Z"
     },
     "xiarho/semat": {
       "count": 55,
-      "updatedAt": "2026-11-28T20:18:12.636Z"
+      "updatedAt": "2026-11-29T07:40:52.863Z"
     },
     "xzf-thu/audio-reasoner": {
       "count": 301,
-      "updatedAt": "2026-11-28T20:18:12.636Z"
+      "updatedAt": "2026-11-29T07:40:52.863Z"
     },
     "xzf-thu/mega-asr": {
       "count": 1153,
-      "updatedAt": "2026-11-28T20:18:12.636Z"
+      "updatedAt": "2026-11-29T07:40:52.863Z"
     },
     "xzf-thu/voicemem": {
       "count": 2904,
-      "updatedAt": "2026-11-28T20:18:12.636Z"
+      "updatedAt": "2026-11-29T07:40:52.863Z"
     },
     "yangling0818/supercorrect-llm": {
       "count": 90,
-      "updatedAt": "2026-11-28T20:18:12.636Z"
+      "updatedAt": "2026-11-29T07:40:52.863Z"
     },
     "yinbo0927/framemorrow": {
       "count": 230,
-      "updatedAt": "2026-11-28T20:18:12.636Z"
+      "updatedAt": "2026-11-29T07:40:52.863Z"
     },
     "yinbo0927/spot-e": {
       "count": 7,
-      "updatedAt": "2026-11-28T20:18:12.636Z"
+      "updatedAt": "2026-11-29T07:40:52.863Z"
     },
     "yu-deep/vismem": {
       "count": 101,
-      "updatedAt": "2026-11-28T20:18:12.636Z"
+      "updatedAt": "2026-11-29T07:40:52.863Z"
     },
     "yuan-hou/human-mme": {
       "count": 24,
-      "updatedAt": "2026-11-28T20:18:12.636Z"
+      "updatedAt": "2026-11-29T07:40:52.863Z"
     },
     "yue-zhongqi/tif": {
       "count": 13,
-      "updatedAt": "2026-11-28T20:18:12.636Z"
+      "updatedAt": "2026-11-29T07:40:52.863Z"
     },
     "yxltya/pointdgmamba": {
       "count": 7,
@@ -347,23 +347,23 @@
     },
     "yxymessi/dtc123": {
       "count": 72,
-      "updatedAt": "2026-11-28T20:18:12.636Z"
+      "updatedAt": "2026-11-29T07:40:52.863Z"
     },
     "zengbohan0217/ipdreamer": {
       "count": 57,
-      "updatedAt": "2026-11-28T20:18:12.636Z"
+      "updatedAt": "2026-11-29T07:40:52.863Z"
     },
     "zhang-tao-whu/pcm": {
       "count": 77,
-      "updatedAt": "2026-11-28T20:18:12.636Z"
+      "updatedAt": "2026-11-29T07:40:52.863Z"
     },
     "zhaohengyuan1/genixer": {
       "count": 115,
-      "updatedAt": "2026-11-28T20:18:12.636Z"
+      "updatedAt": "2026-11-29T07:40:52.863Z"
     },
     "zimingyy/subzero": {
       "count": 21,
-      "updatedAt": "2026-11-28T20:18:12.636Z"
+      "updatedAt": "2026-11-29T07:40:52.863Z"
     }
   }
 }
