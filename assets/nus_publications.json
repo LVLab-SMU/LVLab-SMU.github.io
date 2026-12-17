@@ -1,5 +1,107 @@
 [
   {
+    "year": 2027,
+    "date": "2027",
+    "title": "Orbia: Do Generated Videos Form a Consistent 3D World?",
+    "authors": "Dongyue Lu, Guian Fang, Hur Lim, Yonggang Wu, Yanrong Wang, Hongshan Chen, Shengju Qian, Yue Liao, Wei Chow, Lingdong Kong, Tianxin Huang, Yu Yang, Hongji Yang, Junchao Huang, Ao Liang, Yihao Wang, Zihan Wang, Rong Li, Hanlin Chen, Xin Wang, Wei Tsang Ooi, Mike Zheng Shou, Shuicheng Yan",
+    "venue": "The Fifteenth International Conference on Learning Representations (ICLR), 2027",
+    "links": {
+      "paper": "https://arxiv.org/abs/2610.20693",
+      "project": "https://orbia-bench.github.io/",
+      "code": "https://github.com/worldbench/Orbia"
+    },
+    "displayDate": "2027",
+    "sortDate": "2027-12-31"
+  },
+  {
+    "year": 2027,
+    "date": "2027",
+    "title": "Latent On-Policy Self-Distillation",
+    "authors": "Guibin Zhang, Jiayang Lyu, Ran Sun, Xinlei Yu, Haoyu Zhao, Qibing Ren, Shuicheng Yan",
+    "venue": "The Fifteenth International Conference on Learning Representations (ICLR), 2027",
+    "links": {
+      "paper": "https://arxiv.org/abs/2608.13040"
+    },
+    "displayDate": "2027",
+    "sortDate": "2027-12-31"
+  },
+  {
+    "year": 2027,
+    "date": "2027",
+    "title": "JIT-Agent: Scaling Harness Intelligence via Just-in-Time Harness Evolution",
+    "authors": "Guibin Zhang, Leo Lu, Fangzhou Xie, Kang Zhu, Junhao Wang, Zhifei Xie, Zhaochen Yu, Zihang Liu, Zhongxiang Sun, Qiankun Li, Yue Liao, Heng Chang, Xiaobin Hu, Qibing Ren, Wangchunshu Zhou, Chuanrui Hu, Yafeng Deng, Shuicheng Yan",
+    "venue": "The Fifteenth International Conference on Learning Representations (ICLR), 2027",
+    "links": {
+      "paper": "https://arxiv.org/abs/2608.25593",
+      "code": "https://github.com/bingreeky/JIT"
+    },
+    "displayDate": "2027",
+    "sortDate": "2027-12-31"
+  },
+  {
+    "year": 2027,
+    "date": "2027",
+    "title": "DOPD: Dual On-policy Distillation",
+    "authors": "Xinlei Yu, Gen Li, Qingyi Si, Guibin Zhang, Yuqi Xu, Congcong Wang, Shuai Dong, Kaiwen Tuo, Xiangyu Zeng, Kaituo Feng, Qunzhong Wang, Yang Shi, Xiaobin Hu, Xiangyu Yue, Jiaqi Wang, Shuicheng Yan",
+    "venue": "The Fifteenth International Conference on Learning Representations (ICLR), 2027",
+    "links": {
+      "paper": "https://arxiv.org/abs/2606.30626"
+    },
+    "displayDate": "2027",
+    "sortDate": "2027-12-31"
+  },
+  {
+    "year": 2027,
+    "date": "2027",
+    "title": "QuantWM: Temporally Consistent 2-Bit KV Cache Quantization for Video World Models",
+    "authors": "Jiaqi Zhao, Xiaobin Hu, Bo Yin, Junpeng Jiang, Miao Zhang, Shuicheng Yan",
+    "venue": "The Fifteenth International Conference on Learning Representations (ICLR), 2027",
+    "links": {
+      "paper": "https://arxiv.org/abs/2609.26425"
+    },
+    "displayDate": "2027",
+    "sortDate": "2027-12-31"
+  },
+  {
+    "year": 2027,
+    "date": "2027",
+    "title": "VoiceMem: Streaming Dual-Brain Memory for Real-Time Interaction",
+    "authors": "Zhifei Xie, Jiaqi Lang, Ze An, Yifan Zhao, Dongchao Yang, Kai Li, Ziyang Ma, Mingbao Lin, Chunyan Miao, Shuicheng Yan",
+    "venue": "The Fifteenth International Conference on Learning Representations (ICLR), 2027",
+    "links": {
+      "paper": "https://arxiv.org/abs/2608.26005",
+      "code": "https://github.com/xzf-thu/VoiceMem"
+    },
+    "displayDate": "2027",
+    "sortDate": "2027-12-31"
+  },
+  {
+    "year": 2027,
+    "date": "2027",
+    "title": "UMI-WM: Interactive World Modeling for Bimanual Manipulation from Wrist Cameras",
+    "authors": "Jingxiang Guo, Haoyu Zhao, Xidong Zhang, Yuhang Zheng, Hao Wu, Chen Gao, Jianshu Zhou, Shuicheng Yan, Weihao Yuan",
+    "venue": "The Fifteenth International Conference on Learning Representations (ICLR), 2027",
+    "links": {
+      "paper": "https://arxiv.org/abs/2610.23913",
+      "project": "https://www.lv-lab.org/umi-wm/"
+    },
+    "displayDate": "2027",
+    "sortDate": "2027-12-31"
+  },
+  {
+    "year": 2027,
+    "date": "2027",
+    "title": "WARD: Adversarially Robust Defense of Web Agents Against Prompt Injections",
+    "authors": "Tri Cao, Yulin Chen, Thanh Hieu Cao, Yibo Li, Khoi M. Le, Thong Thanh Nguyen, Yuexin Li, Yufei He, Yue Liu, Shuicheng Yan, Bryan Hooi",
+    "venue": "The Fifteenth International Conference on Learning Representations (ICLR), 2027",
+    "links": {
+      "paper": "https://arxiv.org/abs/2605.15030",
+      "project": "https://caothientri2001vn.github.io/WARD-WebAgent/"
+    },
+    "displayDate": "2027",
+    "sortDate": "2027-12-31"
+  },
+  {
     "year": 2026,
     "date": "2026",
     "title": "WebAgentGuard: A Reasoning-Driven Guard Model for Detecting Prompt Injection Attacks in Web Agents",
@@ -489,18 +591,6 @@
     "venue": "ICML 2026 AIWILD Workshop, 2026",
     "links": {
       "paper": "https://openreview.net/forum?id=h3t25yHdPc"
-    },
-    "displayDate": "2026",
-    "sortDate": "2026-12-31"
-  },
-  {
-    "year": 2026,
-    "date": "2026",
-    "title": "WARD: Adversarially Robust Defense of Web Agents Against Prompt Injections",
-    "authors": "Tri Cao, Yulin Chen, Thanh Hieu Cao, Yibo Li, Khoi M. Le, Thong Thanh Nguyen, Yuexin Li, Yufei He, Yue Liu, Shuicheng Yan, Bryan Hooi",
-    "venue": "ICML 2026 AIWILD Workshop, 2026",
-    "links": {
-      "paper": "https://openreview.net/forum?id=wjnoc49RpR"
     },
     "displayDate": "2026",
     "sortDate": "2026-12-31"

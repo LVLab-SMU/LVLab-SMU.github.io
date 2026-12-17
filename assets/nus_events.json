@@ -1,5 +1,14 @@
 [
   {
+    "date": "2026-12",
+    "title": "ICLR 2027 paper acceptances",
+    "summary": "Congratulations to the authors of Orbia, Latent On-Policy Self-Distillation, JIT-Agent, MemAny, DOPD, QuantWM, VoiceMem, UMI-WM, and WARD on their acceptance to ICLR 2027.",
+    "link": "https://www.lv-lab.org/nus/publications.html",
+    "year": 2026,
+    "displayDate": "2026-12",
+    "sortDate": "2026-12-17"
+  },
+  {
     "date": "2026-11",
     "title": "We released FrameMorrow: Future-Guided Frame Selection for Long-Horizon Video Generation.",
     "summary": "FrameMorrow introduces prospective tokens to anticipate future information needs and select relevant historical frames, enabling plug-and-play improvements in long-range consistency and visual quality across diverse video generation models.",
