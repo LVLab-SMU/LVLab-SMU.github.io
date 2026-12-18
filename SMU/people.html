@@ -1,14 +1,11 @@
 <!DOCTYPE html>
 <html lang="en-US">
 
-<meta http-equiv="content-type" content="text/html;charset=UTF-8" />
 <head>
     <meta charset="UTF-8">
-    <meta charset="utf-8">
-    
     <meta http-equiv="X-UA-Compatible" content="IE=edge">
     <meta name="viewport" content="width=device-width, initial-scale=1">
-        <meta name="theme-color" content="#0f2d73">
+    <meta name="theme-color" content="#0f2d73">
     <link rel="icon" href="../favicon.ico" sizes="any">
     <link rel="icon" type="image/png" sizes="32x32" href="../favicon-32x32.png">
     <link rel="apple-touch-icon" href="../apple-touch-icon.png">
@@ -20,7 +17,7 @@
     <meta property="og:description" content="People page for Learning and Vision Laboratory (LV-Lab) at SCIS, SMU.">
     <meta property="og:url" content="https://www.lv-lab.org/SMU/people.html">
     <meta property="og:image" content="https://www.lv-lab.org/android-chrome-512x512.png">
-<meta name="description" content="People page for Learning and Vision Laboratory (LV-Lab) at SCIS, SMU.">
+    <meta name="description" content="People page for Learning and Vision Laboratory (LV-Lab) at SCIS, SMU.">
     <meta name="keywords" content="Learning and Vision Laboratory (LV-Lab), LV-Lab @ SMU, SCIS, SMU, AI, machine learning, computer vision">
     <title>People · LV-Lab @ SMU</title>
 
@@ -149,8 +146,9 @@
         text-indent: 2em;
     }
 
-    .right-wrapper{
-        min-width:0;         
+    .right-wrapper {
+        min-width: 0;
+        flex: 1;
     }
 
     .social-icons {
@@ -168,8 +166,38 @@
     .social-icons a:hover {
         color: #ee7023;  /* 橙色 hover 效果，可改为品牌色 */
     }
-</style>
 
+    @media (max-width: 1199px) {
+        .custom-card .right-wrapper {
+            flex-basis: 100%;
+            margin-top: 1rem;
+        }
+        .custom-card .justify-text {
+            padding-left: 0;
+            border-left: 0;
+            text-align: left;
+            text-indent: 0;
+        }
+    }
+
+    .pages-header .breadcrumbs { color: white; }
+
+    @media (max-width: 575px) {
+        .section-title h2 { font-size: 2rem; }
+        .custom-card { flex-direction: column; text-align: center; }
+        .profile-portrait { margin-bottom: 1rem; }
+        .social-icons { justify-content: center; }
+        .pages-header { background-position: 20% center; }
+        .pages-header h1 { font-size: 2.4rem; }
+        .pages-header .breadcrumbs { font-size: 0.9rem; }
+        .custom-grid { grid-template-columns: 1fr 1fr; margin: 0 -6px; }
+        .custom-grid > .col { padding: 0 6px; }
+        .card .px-3 { padding: 0 0.5rem !important; }
+        .card-body, .card-footer { padding-left: 0.5rem; padding-right: 0.5rem; }
+        .card-title { font-size: 1.05rem; }
+        .card-footer { margin-right: 0; }
+    }
+</style>
 </head>
 
 <body class=" ">
@@ -262,401 +290,138 @@ background-image: url(../images/banner_8.webp);
 </div>
 </div>
 
-<section class="latest-project section-padding" style="padding-bottom: 5px; padding-top: 4rem;">
-    <div class="container">
-
-      <div class="row justify-content-center">
+<section class="container pt-5 pt-md-6 pb-0" id="director" hidden>
+    <div class="row justify-content-center">
         <div class="col-lg-10">
-          
-            <div class="d-flex flex-wrap align-items-center shadow-sm p-4 mb-3 bg-white rounded custom-card">
-
-            <div style="flex: 0 0 auto; padding-right: 20px;">
-                <img src="../images/Pan Zhou.jpeg" alt="Dr. Pan Zhou"
-                    class="profile-portrait" decoding="async"
-                    style="width: 180px; border-radius: 10px;">
-            </div>
-
-            <div style="flex: 0 0 auto; padding-right: 10px; line-height: 1.6; padding-bottom: 1rem;">
-                <div style="font-size: 1.7rem; font-weight: 500; color: #ee7023; text-primary: fw-bold;">Director</div>
-                <div style="font-weight: 600; font-size: 1.7rem;"><a href="https://panzhous.github.io/" style="color: #333; ">Dr. Pan Zhou</a></div>
-                <div style="color: #777; font-size: 1rem;">Assistant Professor,<br> School of Computing <br> and Information Systems,<br> Singapore Management University</div>
-                <div class="social-icons">
-                    <a href="https://www.linkedin.com/in/zhou-pan-29986b111/" target="_blank" rel="noopener noreferrer" title="LinkedIn" aria-label="LinkedIn">
-                      <i class="fab fa-linkedin-in"></i>
-                    </a>
-                    
-                    <a href="https://scholar.google.com/citations?user=0b7ZqlcAAAAJ&hl=en" target="_blank" rel="noopener noreferrer" title="Google Scholar" aria-label="Google Scholar">
-                      <i class="fas fa-graduation-cap"></i>
-                    </a>
-                    <a href="mailto:panzhou@smu.edu.sg" title="Email" aria-label="Email">
-                      <i class="fas fa-envelope"></i>
-                    </a>
-                  </div>
-            </div>
-            
-            <div style="width: 1px; background-color: #ddd; height: auto; margin-right: 10px; align-self: flex-end;"></div>
-
-            <div class="right-wrapper d-flex flex-column justify-content-center" style="flex:1;">
-                <div class="right-panel justify-text">
-                    <p style="margin-bottom: 0;">
-                        <strong>Dr. Pan Zhou</strong> is <a href="https://faculty.smu.edu.sg/profile/zhou-pan-7776">tenure-track  Assistant Professor</a> at the School of Computing and Information Systems, Singapore Management University. Previously, he was a Senior Research Scientist at Sea AI Lab and a Research Scientist at Salesforce. He received his Ph.D. from the National University of Singapore, advised by <a href="https://scholar.google.com.sg/citations?user=Q8iay0gAAAAJ&hl=en">Prof. Jiashi Feng</a> and <a href="https://yanshuicheng.info/"> Prof. Shuicheng Yan</a>, and graduated at Peking University, working with <a href="https://zhouchenlin.github.io/"> Prof. Zhouchen Lin</a>  and <a href="https://scholar.google.com/citations?user=NeCCx-kAAAAJ&hl=en"> Prof. Chao Zhang</a>. He also collaborated closely with <a href="https://sites.google.com/site/xtyuan1980/"> Prof. Xiaotong Yuan</a>. In addition, he spent several enriching months as a visiting student at Georgia Tech in 2018 and at Princeton University in 2019.
-                    </p>
+            <div class="d-flex align-items-center shadow-sm p-4 bg-white rounded custom-card">
+                <img class="profile-portrait mr-sm-3" width="180" alt="" decoding="async" style="border-radius: 10px;">
+                <div class="pr-sm-3" style="line-height: 1.6;">
+                    <div data-field="role" style="font-size: 1.7rem; font-weight: 500; color: #ee7023;"></div>
+                    <div style="font-weight: 600; font-size: 1.7rem;">
+                        <a data-field="name" data-link="home" style="color: #333;"></a>
+                    </div>
+                    <div data-field="affiliation" style="color: #777; white-space: pre-line;"></div>
+                    <div class="social-icons">
+                        <a data-link="linkedin" title="LinkedIn"><i class="fab fa-linkedin-in"></i></a>
+                        <a data-link="scholar" title="Google Scholar"><i class="fas fa-graduation-cap"></i></a>
+                        <a data-link="email" title="Email"><i class="fas fa-envelope"></i></a>
+                    </div>
+                </div>
+                <div class="right-wrapper">
+                    <p class="director-bio justify-text mb-0"><strong data-field="name"></strong> </p>
                 </div>
             </div>
-          </div>
-        </div>
-      </div>
-    </div>
-</section>
-
-<section class="pt-6 pb-6">
-    <div class="container">
-        <div class="row">
-            <div class="col-md-12 text-left section-title" style="margin-bottom: 30px; margin-top: -20px;">
-                <h2>Research Staff & Student
-                </h2>
-            </div>
-        </div>
-
-        <div class="row custom-grid">
-            <div class="col">
-                <div class="card d-flex flex-column h-100">
-                    <div class="px-3 mt-3">
-                        <img src="../images/people/Xiandong Zou.jpeg" class="card-img mb-neg-2" alt="Xiandong Zou portrait" loading="lazy" decoding="async">
-                    </div>
-                    <div class="card-body">
-                        
-                        <h6 class="card-title mb-0">Xiandong Zou</h6>
-                        <p class="card-text mb-neg-1 fs--1 text-primary fw-bold">Ph.D. Student</p>
-                        <p class="mb-neg-2">2025.01 ~ Present</p>
-                    </div>
-                    <div class="card-footer mt-auto">
-                        <a href="https://yqcca.github.io/" target="_blank" rel="noopener noreferrer" aria-label="Xiandong Zou homepage"><i class="zmdi zmdi-home zmdi-hc-fw"></i></a>
-                        <a href="https://scholar.google.com/citations?user=ZhM-pMsAAAAJ&hl=en" target="_blank" rel="noopener noreferrer" aria-label="Xiandong Zou Google Scholar"><i class="zmdi zmdi-google zmdi-hc-fw"></i></a>
-                        <a href="https://github.com/Yqcca" target="_blank" rel="noopener noreferrer" aria-label="Xiandong Zou GitHub"><i class="zmdi zmdi-github zmdi-hc-fw"></i></a>
-                    </div> 
-                </div> 
-            </div>
-            
-            <div class="col">
-                <div class="card d-flex flex-column h-100">
-                    <div class="px-3 mt-3">
-                        <img src="../images/people/Lifu Wang.jpg" class="card-img mb-neg-2" alt="Lifu Wang portrait" loading="lazy" decoding="async">
-                    </div>
-                    <div class="card-body">
-                        
-                        <h6 class="card-title mb-0">Lifu Wang</h6>
-                        <p class="card-text mb-neg-1 fs--1 text-primary fw-bold">Ph.D. Student</p>
-                        <p class="mb-neg-2">2026.01 ~ Present</p>
-                    </div>
-                    <div class="card-footer mt-auto">
-                        
-                        <a href="https://scholar.google.com/citations?view_op=list_works&hl=en&user=BE66sFgAAAAJ" target="_blank" rel="noopener noreferrer" aria-label="Lifu Wang Google Scholar"><i class="zmdi zmdi-google zmdi-hc-fw"></i></a>
-                        <a href="https://github.com/LifuWang-66" target="_blank" rel="noopener noreferrer" aria-label="Lifu Wang GitHub"><i class="zmdi zmdi-github zmdi-hc-fw"></i></a>
-                    </div> 
-                </div> 
-            </div>
-
-            <div class="col">
-                <div class="card d-flex flex-column h-100">
-                    <div class="px-3 mt-3">
-                        <img src="../images/people/Hung Manh Pham.jpg" class="card-img mb-neg-2" alt="Hung Manh Pham portrait" loading="lazy" decoding="async">
-                    </div>
-                    <div class="card-body">
-                        
-                        <h6 class="card-title mb-0">Hung Manh Pham</h6>
-                        <p class="card-text mb-neg-1 fs--1 text-primary fw-bold">Ph.D. Student</p>
-                        <p class="mb-neg-2">2025.12 ~ Present</p>
-                    </div>
-                    <div class="card-footer mt-auto">
-                        <a href="https://maxph2211.com" target="_blank" rel="noopener noreferrer" aria-label="Hung Manh Pham homepage"><i class="zmdi zmdi-home zmdi-hc-fw"></i></a>
-                        <a href="https://scholar.google.com/citations?user=vdu7WasAAAAJ&hl=en" target="_blank" rel="noopener noreferrer" aria-label="Hung Manh Pham Google Scholar"><i class="zmdi zmdi-google zmdi-hc-fw"></i></a>
-                        <a href="https://github.com/manhph2211" target="_blank" rel="noopener noreferrer" aria-label="Hung Manh Pham GitHub"><i class="zmdi zmdi-github zmdi-hc-fw"></i></a>
-                    </div> 
-                </div> 
-            </div>
-
-            <div class="col">
-                <div class="card d-flex flex-column h-100">
-                    <div class="px-3 mt-3">
-                        <img src="../images/people/Siyu Cao.jpg" class="card-img mb-neg-2" alt="Siyu Cao portrait" loading="lazy" decoding="async">
-                    </div>
-                    <div class="card-body">
-                        
-                        <h6 class="card-title mb-0">Siyu Cao</h6>
-                        <p class="card-text mb-neg-1 fs--1 text-primary fw-bold">Ph.D. Student</p>
-                        <p class="mb-neg-2">2025.11 ~ Present</p>
-                    </div>
-                    <div class="card-footer mt-auto">
-                        
-                        <a href="https://scholar.google.com/citations?user=bG2g9NUAAAAJ&hl=en&oi=ao" target="_blank" rel="noopener noreferrer" aria-label="Siyu Cao Google Scholar"><i class="zmdi zmdi-google zmdi-hc-fw"></i></a>
-                        <a href="https://github.com/scao0208" target="_blank" rel="noopener noreferrer" aria-label="Siyu Cao GitHub"><i class="zmdi zmdi-github zmdi-hc-fw"></i></a>
-                    </div> 
-                </div> 
-            </div>
-
-            <div class="col">
-                <div class="card d-flex flex-column h-100">
-                    <div class="px-3 mt-3">
-                        <img src="../images/people/Jinyang Wu.jpeg" class="card-img mb-neg-2" alt="Jinyang Wu portrait" loading="lazy" decoding="async">
-                    </div>
-                    <div class="card-body">
-                        
-                        <h6 class="card-title mb-0">Jinyang Wu</h6>
-                        <p class="card-text mb-neg-1 fs--1 text-primary fw-bold">Master Student</p>
-                        <p class="mb-neg-2">2024.08 ~ Present</p>
-                    </div>
-                    <div class="card-footer mt-auto">
-                        <span style="opacity: 0;">
-                            
-                            <i class="zmdi zmdi-home zmdi-hc-fw"></i></a>
-                            <i class="zmdi zmdi-google zmdi-hc-fw"></i></a>
-                            <i class="zmdi zmdi-github zmdi-hc-fw"></i></a>
-                        </span>
-                    </div> 
-                </div> 
-            </div>
-
-            <div class="col">
-                <div class="card d-flex flex-column h-100">
-                    <div class="px-3 mt-3">
-                        <img src="../images/people/nibras.png" class="card-img mb-neg-2" alt="Mohammed Nibras Abdulla portrait" loading="lazy" decoding="async">
-                    </div>
-                    <div class="card-body">
-                        
-                        <h6 class="card-title mb-0">Mohammed Nibras Abdulla</h6>
-                        <p class="card-text mb-neg-1 fs--1 text-primary fw-bold">Master Student</p>
-                        <p class="mb-neg-2">2026.08 ~ Present</p>
-                    </div>
-                    <div class="card-footer mt-auto">
-                        <a href="https://www.linkedin.com/in/mohdnibras/" target="_blank" rel="noopener noreferrer" aria-label="Mohammed Nibras Abdulla homepage"><i class="zmdi zmdi-home zmdi-hc-fw"></i></a>
-                        <a href="https://github.com/nibess1" target="_blank" rel="noopener noreferrer" aria-label="Mohammed Nibras Abdulla GitHub"><i class="zmdi zmdi-github zmdi-hc-fw"></i></a>
-                        
-                    </div> 
-                </div> 
-            </div>
-
-            <div class="col">
-                <div class="card d-flex flex-column h-100">
-                    <div class="px-3 mt-3">
-                        <img src="../images/people/Shaun.png" class="card-img mb-neg-2" alt="Shaun portrait" loading="lazy" decoding="async">
-                    </div>
-                    <div class="card-body">
-                        
-                        <h6 class="card-title mb-0">Mohammed Nibras Abdulla</h6>
-                        <p class="card-text mb-neg-1 fs--1 text-primary fw-bold">Research Engineer</p>
-                        <p class="mb-neg-2">2026.12 ~ Present</p>
-                    </div>
-                    <div class="card-footer mt-auto">
-                        <a href="https://phamson02.github.io" target="_blank" rel="noopener noreferrer" aria-label="Shaun homepage"><i class="zmdi zmdi-home zmdi-hc-fw"></i></a>
-                        <a href="https://scholar.google.com/citations?user=bS_rVaAAAAAJ&hl=en" target="_blank" rel="noopener noreferrer" aria-label="Shaun Google Scholar"><i class="zmdi zmdi-google zmdi-hc-fw"></i></a>
-                        <a href="https://github.com/phamson02" target="_blank" rel="noopener noreferrer" aria-label="Shaun GitHub"><i class="zmdi zmdi-github zmdi-hc-fw"></i></a>
-                        
-                    </div> 
-                </div> 
-            </div>
-
-            <div class="col">
-                <div class="card d-flex flex-column h-100">
-                    <div class="px-3 mt-3">
-                        <img src="../images/people/Yubing Bao.jpg" class="card-img mb-neg-2" alt="Yubing Bao portrait" loading="lazy" decoding="async">
-                    </div>
-                    <div class="card-body">
-                        
-                        <h6 class="card-title mb-0">Yubing Bao</h6>
-                        <p class="card-text mb-neg-1 fs--1 text-primary fw-bold">Visiting Ph.D. Student</p>
-                        <p class="mb-neg-2">2026.09 ~ Present</p>
-                    </div>
-                    <div class="card-footer mt-auto">
-                        
-                        <a href="https://scholar.google.com/citations?user=XCw4SAgAAAAJ&hl=zh-CN" target="_blank" rel="noopener noreferrer" aria-label="Yubing Bao Google Scholar"><i class="zmdi zmdi-google zmdi-hc-fw"></i></a>
-                        <a href="https://github.com/nyxbyb" target="_blank" rel="noopener noreferrer" aria-label="Yubing Bao GitHub"><i class="zmdi zmdi-github zmdi-hc-fw"></i></a>
-                    </div> 
-                </div> 
-            </div>
-
-            <div class="col">
-                <div class="card d-flex flex-column h-100">
-                    <div class="px-3 mt-3">
-                        <img src="../images/people/Junhao Qin.jpg" class="card-img mb-neg-2" alt="Junhao Qin portrait" loading="lazy" decoding="async">
-                    </div>
-                    <div class="card-body">
-                        
-                        <h6 class="card-title mb-0">Junhao Qin</h6>
-                        <p class="card-text mb-neg-1 fs--1 text-primary fw-bold">Visiting Ph.D. Student</p>
-                        <p class="mb-neg-2">2026.09 ~ Present</p>
-                    </div>
-                    <div class="card-footer mt-auto">
-                    
-                        <a href="https://github.com/QinYiwan" target="_blank" rel="noopener noreferrer" aria-label="Junhao Qin GitHub"><i class="zmdi zmdi-github zmdi-hc-fw"></i></a>
-                    </div> 
-                </div> 
-            </div>
-
-            
-            <div class="col">
-                <div class="card d-flex flex-column h-100">
-                    <div class="px-3 mt-3">
-                        <img src="../images/people/Xinyu Pu.png" class="card-img mb-neg-2" alt="Xinyu Pu portrait" loading="lazy" decoding="async">
-                    </div>
-                    <div class="card-body">
-                        
-                        <h6 class="card-title mb-0">Xinyu Pu</h6>
-                        <p class="card-text mb-neg-1 fs--1 text-primary fw-bold">Visiting Master Student</p>
-                        <p class="mb-neg-2">2026.05 ~ Present</p>
-                    </div>
-                    <div class="card-footer mt-auto">
-                        <a href="https://xinyu-pu.github.io/" target="_blank" rel="noopener noreferrer" aria-label="Xinyu Pu homepage"><i class="zmdi zmdi-home zmdi-hc-fw"></i></a>
-                        <a href="https://scholar.google.com/citations?user=PVe5xFUAAAAJ" target="_blank" rel="noopener noreferrer" aria-label="Xinyu Pu Google Scholar"><i class="zmdi zmdi-google zmdi-hc-fw"></i></a>
-                        <a href="https://github.com/xinyu-pu" target="_blank" rel="noopener noreferrer" aria-label="Xinyu Pu GitHub"><i class="zmdi zmdi-github zmdi-hc-fw"></i></a>
-                    </div> 
-                </div> 
-            </div>
-
-            <div class="col">
-                <div class="card d-flex flex-column h-100">
-                    <div class="px-3 mt-3">
-                        <img src="../images/people/Runzhi Deng.jpg" class="card-img mb-neg-2" alt="Runzhi Deng portrait" loading="lazy" decoding="async">
-                    </div>
-                    <div class="card-body">
-                        
-                        <h6 class="card-title mb-0">Runzhi Deng</h6>
-                        <p class="card-text mb-neg-1 fs--1 text-primary fw-bold">Visiting Master Student</p>
-                        <p class="mb-neg-2">2026.05 ~ 2026.10</p>
-                    </div>
-                    <div class="card-footer mt-auto">
-                        <a href="https://github.com/KomorebiWerts" target="_blank" rel="noopener noreferrer" aria-label="Runzhi Deng GitHub"><i class="zmdi zmdi-github zmdi-hc-fw"></i></a>
-                        
-                    </div> 
-                </div> 
-            </div>
-
-            <div class="col">
-                <div class="card d-flex flex-column h-100">
-                    <div class="px-3 mt-3">
-                        <img src="../images/people/Wenbin Wang.jpg" class="card-img mb-neg-2" alt="Wenbin Wang portrait" loading="lazy" decoding="async">
-                    </div>
-                    <div class="card-body">
-                        
-                        <h6 class="card-title mb-0">Wenbin Wang</h6>
-                        <p class="card-text mb-neg-1 fs--1 text-primary fw-bold">Visiting Ph.D. Student</p>
-                        <p class="mb-neg-2">2025.10 ~ 2026.10</p>
-                    </div>
-                    <div class="card-footer mt-auto">
-                        
-                        <a href="https://scholar.google.com/citations?hl=zh-CN&user=DSq3RSYAAAAJ" target="_blank" rel="noopener noreferrer" aria-label="Wenbin Wang Google Scholar"><i class="zmdi zmdi-google zmdi-hc-fw"></i></a>
-                        <a href="https://github.com/DreamMr" target="_blank" rel="noopener noreferrer" aria-label="Wenbin Wang GitHub"><i class="zmdi zmdi-github zmdi-hc-fw"></i></a>
-                    </div> 
-                </div> 
-            </div>
-
-            <div class="col">
-                <div class="card d-flex flex-column h-100">
-                    <div class="px-3 mt-3">
-                        <img src="../images/people/Wenzhe Yin.jpg" class="card-img mb-neg-2" alt="Wenzhe Yin portrait" loading="lazy" decoding="async">
-                    </div>
-                    <div class="card-body">
-                        
-                        <h6 class="card-title mb-0">Wenzhe Yin</h6>
-                        <p class="card-text mb-neg-1 fs--1 text-primary fw-bold">Visiting Ph.D. Student</p>
-                        <p class="mb-neg-2">2025.08 ~ 2026.06</p>
-                    </div>
-                    <div class="card-footer mt-auto">
-                        <a href="https://ywzcode.github.io/" target="_blank" rel="noopener noreferrer" aria-label="Wenzhe Yin homepage"><i class="zmdi zmdi-home zmdi-hc-fw"></i></a>
-                        <a href="https://scholar.google.com/citations?user=2y3cf-sAAAAJ" target="_blank" rel="noopener noreferrer" aria-label="Wenzhe Yin Google Scholar"><i class="zmdi zmdi-google zmdi-hc-fw"></i></a>
-                        <a href="https://github.com/ywzcode" target="_blank" rel="noopener noreferrer" aria-label="Wenzhe Yin GitHub"><i class="zmdi zmdi-github zmdi-hc-fw"></i></a>
-                    </div> 
-                </div> 
-            </div>
-
-            <div class="col">
-                <div class="card d-flex flex-column h-100">
-                    <div class="px-3 mt-3">
-                        <img src="../images/people/Qi Zhao.jpeg" class="card-img mb-neg-2" alt="Qi Zhao portrait" loading="lazy" decoding="async">
-                    </div>
-                    <div class="card-body">
-                        
-                        <h6 class="card-title mb-0">Qi Zhao</h6>
-                        <p class="card-text mb-neg-1 fs--1 text-primary fw-bold">Visiting Ph.D. Student</p>
-                        <p class="mb-neg-2">2024.10 ~ 2026.08</p>
-                    </div>
-                    <div class="card-footer mt-auto">
-                        <a href="https://scholar.google.com/citations?hl=en&pli=1&user=GIBwOR8AAAAJ" target="_blank" rel="noopener noreferrer" aria-label="Qi Zhao Google Scholar"><i class="zmdi zmdi-google zmdi-hc-fw"></i></a>
-                        
-                    </div> 
-                </div> 
-            </div>
-
-            <div class="col">
-                <div class="card d-flex flex-column h-100">
-                    <div class="px-3 mt-3">
-                        <img src="../images/people/Xiao Dong.jpeg" class="card-img mb-neg-2" alt="Xiao Dong portrait" loading="lazy" decoding="async">
-                    </div>
-                    <div class="card-body">
-                        
-                        <h6 class="card-title mb-0">Xiao Dong</h6>
-                        <p class="card-text mb-neg-1 fs--1 text-primary fw-bold">Visiting Ph.D. Student</p>
-                        <p class="mb-neg-2">2024.10 ~ 2025.10</p>
-                    </div>
-                    <div class="card-footer mt-auto">
-                        <a href="https://www.researchgate.net/profile/Xiao-Dong-9?ev=hdr_xprf&_tp=eyJjb250ZXh0Ijp7ImZpcnN0UGFnZSI6ImhvbWUiLCJwYWdlIjoiaG9tZSIsInBvc2l0aW9uIjoiZ2xvYmFsSGVhZGVyIn19" target="_blank" rel="noopener noreferrer" aria-label="Xiao Dong ResearchGate"><i class="zmdi zmdi-home zmdi-hc-fw"></i></a>
-                        <a href="https://scholar.google.com.hk/citations?user=jXLkbw8AAAAJ&hl=zh-CN" target="_blank" rel="noopener noreferrer" aria-label="Xiao Dong Google Scholar"><i class="zmdi zmdi-google zmdi-hc-fw"></i></a>
-                        <a href="https://github.com/Xiaodongsuper" target="_blank" rel="noopener noreferrer" aria-label="Xiao Dong GitHub"><i class="zmdi zmdi-github zmdi-hc-fw"></i></a>
-                    </div> 
-                </div> 
-            </div>
-
-            <div class="col">
-                <div class="card d-flex flex-column h-100">
-                    <div class="px-3 mt-3">
-                        <img src="../images/people/Ruihao Xia.jpeg" class="card-img mb-neg-2" alt="Ruihao Xia portrait" loading="lazy" decoding="async">
-                    </div>
-                    <div class="card-body">
-                        
-                        <h6 class="card-title mb-0">Ruihao Xia</h6>
-                        <p class="card-text mb-neg-1 fs--1 text-primary fw-bold">Visiting Ph.D. Student</p>
-                        <p class="mb-neg-2">2025.01 ~ 2025.11</p>
-                    </div>
-                    <div class="card-footer mt-auto">
-                        <a href="https://xiarho.github.io/" target="_blank" rel="noopener noreferrer" aria-label="Ruihao Xia homepage"><i class="zmdi zmdi-home zmdi-hc-fw"></i></a>
-                        <a href="https://scholar.google.com/citations?user=xvFJmwIAAAAJ&hl=zh-CN" target="_blank" rel="noopener noreferrer" aria-label="Ruihao Xia Google Scholar"><i class="zmdi zmdi-google zmdi-hc-fw"></i></a>
-                        <a href="https://github.com/xiarho" target="_blank" rel="noopener noreferrer" aria-label="Ruihao Xia GitHub"><i class="zmdi zmdi-github zmdi-hc-fw"></i></a>
-                    </div> 
-                </div> 
-            </div>
-            
-            <div class="col">
-                <div class="card d-flex flex-column h-100">
-                    <div class="px-3 mt-3">
-                        <img src="../images/people/Jie Liu.jpeg" class="card-img mb-neg-2" alt="Jie Liu portrait" loading="lazy" decoding="async">
-                    </div>
-                    <div class="card-body">
-                        
-                        <h6 class="card-title mb-0">Jie Liu</h6>
-                        <p class="card-text mb-neg-1 fs--1 text-primary fw-bold">Visiting Ph.D. Student</p>
-                        <p class="mb-neg-2">2024.01 ~ 2025.09</p>
-                    </div>
-                    <div class="card-footer mt-auto">
-                        <a href="https://jliu4ai.github.io/" target="_blank" rel="noopener noreferrer" aria-label="Jie Liu homepage"><i class="zmdi zmdi-home zmdi-hc-fw"></i></a>
-                        <a href="https://scholar.google.com/citations?user=A03ZAtwAAAAJ&hl=en" target="_blank" rel="noopener noreferrer" aria-label="Jie Liu Google Scholar"><i class="zmdi zmdi-google zmdi-hc-fw"></i></a>
-                        <a href="https://github.com/jliu4ai" target="_blank" rel="noopener noreferrer" aria-label="Jie Liu GitHub"><i class="zmdi zmdi-github zmdi-hc-fw"></i></a>
-                    </div> 
-                </div> 
-            </div>
-
-            
         </div>
     </div>
 </section>
 
+<section class="container py-5 py-md-6">
+    <div class="section-title text-left d-flex flex-wrap align-items-center justify-content-between mb-4">
+        <h2 class="mb-2">Research Staff &amp; Students</h2>
+        <a href="./former.html" class="btns mt-0">Former Members <i class="fa fa-angle-right ml-2" aria-hidden="true"></i></a>
+    </div>
+    <div id="people-grid" class="row custom-grid"></div>
+</section>
+
+<template id="member-card">
+    <div class="col">
+        <div class="card d-flex flex-column h-100">
+            <div class="px-3 mt-3">
+                <img class="card-img" alt="" loading="lazy" decoding="async">
+            </div>
+            <div class="card-body">
+                <h3 class="card-title mb-0" data-field="name"></h3>
+                <p class="card-text text-primary mb-0" data-field="role"></p>
+                <p class="member-date mb-0" data-field="date"></p>
+            </div>
+            <div class="card-footer mt-auto">
+                <a data-link="home" title="Homepage"><i class="zmdi zmdi-home zmdi-hc-fw"></i></a>
+                <a data-link="researchgate" title="ResearchGate"><i class="zmdi zmdi-home zmdi-hc-fw"></i></a>
+                <a data-link="scholar" title="Google Scholar"><i class="zmdi zmdi-google zmdi-hc-fw"></i></a>
+                <a data-link="github" title="GitHub"><i class="zmdi zmdi-github zmdi-hc-fw"></i></a>
+            </div>
+        </div>
+    </div>
+</template>
+
+<script src="../assets/js/dev-live-reload.js"></script>
+<script>
+    function fillProfile(profile, person) {
+        const image = profile.querySelector('img');
+        image.src = person.image;
+        image.alt = person.name + ' portrait';
+        for (const field of profile.querySelectorAll('[data-field]')) {
+            field.textContent = person[field.dataset.field];
+        }
+        for (const link of profile.querySelectorAll('[data-link]')) {
+            const url = person.links?.[link.dataset.link];
+            if (!/^(https?:\/\/|mailto:)/i.test(url)) {
+                link.replaceWith(link.textContent);
+                continue;
+            }
+            link.href = url;
+            if (link.title) {
+                link.setAttribute('aria-label', person.name + ' ' + link.title);
+                if (link.dataset.link !== 'email') {
+                    link.target = '_blank';
+                    link.rel = 'noopener noreferrer';
+                }
+            }
+        }
+    }
+
+    function showDirector(person) {
+        const profile = document.getElementById('director');
+        fillProfile(profile, person);
+        const paragraph = profile.querySelector('.director-bio');
+        let remaining = person.bio;
+        const labels = Object.keys(person.bioLinks).sort((a, b) => person.bio.indexOf(a) - person.bio.indexOf(b));
+        for (const label of labels) {
+            const position = remaining.indexOf(label);
+            const url = person.bioLinks[label];
+            if (position < 0 || !/^https?:\/\//i.test(url)) continue;
+            const anchor = document.createElement('a');
+            anchor.href = url;
+            anchor.textContent = label;
+            paragraph.append(remaining.slice(0, position), anchor);
+            remaining = remaining.slice(position + label.length);
+        }
+        paragraph.append(remaining);
+        profile.hidden = false;
+    }
+
+    async function loadPeople() {
+        const response = await fetch('./people.json', { cache: 'no-store' });
+        if (!response.ok) throw new Error(response.statusText);
+        const people = await response.json();
+        const grid = document.getElementById('people-grid');
+        const template = document.getElementById('member-card');
+        const endDate = /~\s*\d{4}\.\d{2}\s*$/;
+        people.sort((a, b) => a.roleOrder - b.roleOrder);
+        for (const person of people) {
+            if (endDate.test(person.date)) continue;
+            if (person.role === 'Director') {
+                showDirector(person);
+                continue;
+            }
+            const card = template.content.cloneNode(true);
+            fillProfile(card, person);
+            grid.append(card);
+        }
+    }
+
+    loadPeople().catch(error => {
+        document.getElementById('people-grid').textContent = 'Could not load lab members. Please try again later.';
+        console.error(error);
+    });
+    window.enableJsonLiveReload?.('./people.json');
+</script>
 <script src="../js/vendor/jquery/jquery-1.12.3.js"></script>
 <script src="../js/vendor/jquery/popper.min.js"></script>
 <script src="../js/vendor/bootstrap.min.js"></script>
 <script src="../js/vendor/jquery.magnific-popup.min.js"></script>
 <script src="../js/vendor/jquery.sticky.js"></script>
 <script src="../js/vendor/owl.carousel.min.js"></script>
-<script src="../js/vendor/jquery/particles.min.js"></script>
-<script src="../js/vendor/particles-app.js"></script>
 <script src="../js/main.js"></script>
 </main>
 

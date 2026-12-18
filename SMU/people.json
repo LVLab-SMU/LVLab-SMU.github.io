@@ -1,0 +1,213 @@
+[
+  {
+    "name": "Dr. Pan Zhou",
+    "image": "../images/Pan Zhou.jpeg",
+    "role": "Director",
+    "roleOrder": 0,
+    "affiliation": "Assistant Professor,\nSchool of Computing\nand Information Systems,\nSingapore Management University",
+    "links": {
+      "home": "https://panzhous.github.io/",
+      "linkedin": "https://www.linkedin.com/in/zhou-pan-29986b111/",
+      "scholar": "https://scholar.google.com/citations?user=0b7ZqlcAAAAJ&hl=en",
+      "email": "mailto:panzhou@smu.edu.sg"
+    },
+    "bio": "is tenure-track Assistant Professor at the School of Computing and Information Systems, Singapore Management University. Previously, he was a Senior Research Scientist at Sea AI Lab and a Research Scientist at Salesforce. He received his Ph.D. from the National University of Singapore, advised by Prof. Jiashi Feng and Prof. Shuicheng Yan, and graduated at Peking University, working with Prof. Zhouchen Lin and Prof. Chao Zhang. He also collaborated closely with Prof. Xiaotong Yuan. In addition, he spent several enriching months as a visiting student at Georgia Tech in 2018 and at Princeton University in 2019.",
+    "bioLinks": {
+      "tenure-track Assistant Professor": "https://faculty.smu.edu.sg/profile/zhou-pan-7776",
+      "Prof. Jiashi Feng": "https://scholar.google.com.sg/citations?user=Q8iay0gAAAAJ&hl=en",
+      "Prof. Shuicheng Yan": "https://yanshuicheng.info/",
+      "Prof. Zhouchen Lin": "https://zhouchenlin.github.io/",
+      "Prof. Chao Zhang": "https://scholar.google.com/citations?user=NeCCx-kAAAAJ&hl=en",
+      "Prof. Xiaotong Yuan": "https://sites.google.com/site/xtyuan1980/"
+    }
+  },
+  {
+    "name": "Xiandong Zou",
+    "image": "../images/people/Xiandong Zou.jpeg",
+    "role": "Ph.D. Student",
+    "roleOrder": 1,
+    "date": "2025.01 ~ Present",
+    "links": {
+      "home": "https://yqcca.github.io/",
+      "scholar": "https://scholar.google.com/citations?user=ZhM-pMsAAAAJ&hl=en",
+      "github": "https://github.com/Yqcca"
+    }
+  },
+  {
+    "name": "Lifu Wang",
+    "image": "../images/people/Lifu Wang.jpg",
+    "role": "Ph.D. Student",
+    "roleOrder": 1,
+    "date": "2026.01 ~ Present",
+    "links": {
+      "scholar": "https://scholar.google.com/citations?view_op=list_works&hl=en&user=BE66sFgAAAAJ",
+      "github": "https://github.com/LifuWang-66"
+    }
+  },
+  {
+    "name": "Hung Manh Pham",
+    "image": "../images/people/Hung Manh Pham.jpg",
+    "role": "Ph.D. Student",
+    "roleOrder": 1,
+    "date": "2025.12 ~ Present",
+    "links": {
+      "home": "https://maxph2211.com",
+      "scholar": "https://scholar.google.com/citations?user=vdu7WasAAAAJ&hl=en",
+      "github": "https://github.com/manhph2211"
+    }
+  },
+  {
+    "name": "Siyu Cao",
+    "image": "../images/people/Siyu Cao.jpg",
+    "role": "Ph.D. Student",
+    "roleOrder": 1,
+    "date": "2025.11 ~ Present",
+    "links": {
+      "scholar": "https://scholar.google.com/citations?user=bG2g9NUAAAAJ&hl=en&oi=ao",
+      "github": "https://github.com/scao0208"
+    }
+  },
+  {
+    "name": "Jinyang Wu",
+    "image": "../images/people/Jinyang Wu.jpeg",
+    "role": "Master Student",
+    "roleOrder": 2,
+    "date": "2024.08 ~ Present",
+    "links": {}
+  },
+  {
+    "name": "Mohammed Nibras Abdulla",
+    "image": "../images/people/nibras.png",
+    "role": "Master Student",
+    "roleOrder": 2,
+    "date": "2026.08 ~ Present",
+    "links": {
+      "home": "https://www.linkedin.com/in/mohdnibras/",
+      "github": "https://github.com/nibess1"
+    }
+  },
+  {
+    "name": "Sơn Phạm",
+    "image": "../images/people/Shaun.png",
+    "role": "Research Engineer",
+    "roleOrder": 3,
+    "date": "2026.12 ~ Present",
+    "links": {
+      "home": "https://phamson02.github.io",
+      "scholar": "https://scholar.google.com/citations?user=bS_rVaAAAAAJ&hl=en",
+      "github": "https://github.com/phamson02"
+    }
+  },
+  {
+    "name": "Yubing Bao",
+    "image": "../images/people/Yubing Bao.jpg",
+    "role": "Visiting Ph.D. Student",
+    "roleOrder": 4,
+    "date": "2026.09 ~ Present",
+    "links": {
+      "scholar": "https://scholar.google.com/citations?user=XCw4SAgAAAAJ&hl=zh-CN",
+      "github": "https://github.com/nyxbyb"
+    }
+  },
+  {
+    "name": "Junhao Qin",
+    "image": "../images/people/Junhao Qin.jpg",
+    "role": "Visiting Ph.D. Student",
+    "roleOrder": 4,
+    "date": "2026.09 ~ Present",
+    "links": {
+      "github": "https://github.com/QinYiwan"
+    }
+  },
+  {
+    "name": "Xinyu Pu",
+    "image": "../images/people/Xinyu Pu.png",
+    "role": "Visiting Master Student",
+    "roleOrder": 5,
+    "date": "2026.05 ~ Present",
+    "links": {
+      "home": "https://xinyu-pu.github.io/",
+      "scholar": "https://scholar.google.com/citations?user=PVe5xFUAAAAJ",
+      "github": "https://github.com/xinyu-pu"
+    }
+  },
+  {
+    "name": "Runzhi Deng",
+    "image": "../images/people/Runzhi Deng.jpg",
+    "role": "Visiting Master Student",
+    "roleOrder": 5,
+    "date": "2026.05 ~ 2026.10",
+    "links": {
+      "github": "https://github.com/KomorebiWerts"
+    }
+  },
+  {
+    "name": "Wenbin Wang",
+    "image": "../images/people/Wenbin Wang.jpg",
+    "role": "Visiting Ph.D. Student",
+    "roleOrder": 4,
+    "date": "2025.10 ~ 2026.10",
+    "links": {
+      "scholar": "https://scholar.google.com/citations?hl=zh-CN&user=DSq3RSYAAAAJ",
+      "github": "https://github.com/DreamMr"
+    }
+  },
+  {
+    "name": "Wenzhe Yin",
+    "image": "../images/people/Wenzhe Yin.jpg",
+    "role": "Visiting Ph.D. Student",
+    "roleOrder": 4,
+    "date": "2025.08 ~ 2026.06",
+    "links": {
+      "home": "https://ywzcode.github.io/",
+      "scholar": "https://scholar.google.com/citations?user=2y3cf-sAAAAJ",
+      "github": "https://github.com/ywzcode"
+    }
+  },
+  {
+    "name": "Qi Zhao",
+    "image": "../images/people/Qi Zhao.jpeg",
+    "role": "Visiting Ph.D. Student",
+    "roleOrder": 4,
+    "date": "2024.10 ~ 2026.08",
+    "links": {
+      "scholar": "https://scholar.google.com/citations?hl=en&pli=1&user=GIBwOR8AAAAJ"
+    }
+  },
+  {
+    "name": "Xiao Dong",
+    "image": "../images/people/Xiao Dong.jpeg",
+    "role": "Visiting Ph.D. Student",
+    "roleOrder": 4,
+    "date": "2024.10 ~ 2025.10",
+    "links": {
+      "researchgate": "https://www.researchgate.net/profile/Xiao-Dong-9?ev=hdr_xprf&_tp=eyJjb250ZXh0Ijp7ImZpcnN0UGFnZSI6ImhvbWUiLCJwYWdlIjoiaG9tZSIsInBvc2l0aW9uIjoiZ2xvYmFsSGVhZGVyIn19",
+      "scholar": "https://scholar.google.com.hk/citations?user=jXLkbw8AAAAJ&hl=zh-CN",
+      "github": "https://github.com/Xiaodongsuper"
+    }
+  },
+  {
+    "name": "Ruihao Xia",
+    "image": "../images/people/Ruihao Xia.jpeg",
+    "role": "Visiting Ph.D. Student",
+    "roleOrder": 4,
+    "date": "2025.01 ~ 2025.11",
+    "links": {
+      "home": "https://xiarho.github.io/",
+      "scholar": "https://scholar.google.com/citations?user=xvFJmwIAAAAJ&hl=zh-CN",
+      "github": "https://github.com/xiarho"
+    }
+  },
+  {
+    "name": "Jie Liu",
+    "image": "../images/people/Jie Liu.jpeg",
+    "role": "Visiting Ph.D. Student",
+    "roleOrder": 4,
+    "date": "2024.01 ~ 2025.09",
+    "links": {
+      "home": "https://jliu4ai.github.io/",
+      "scholar": "https://scholar.google.com/citations?user=A03ZAtwAAAAJ&hl=en",
+      "github": "https://github.com/jliu4ai"
+    }
+  }
+]
