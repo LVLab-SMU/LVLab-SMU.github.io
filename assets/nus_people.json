@@ -307,5 +307,18 @@
       "scholar": "https://scholar.google.com/citations?user=X6-IzF4AAAAJ&hl=zh-CN",
       "github": "https://github.com/quhongyu"
     }
+  },
+  {
+    "name": "Jiahui Zhao",
+    "image": "images/people/jiahui-zhao.jpg",
+    "imageStyle": "object-position: center top;",
+    "role": "Research Assistant",
+    "roleOrder": 4,
+    "date": "2026.12~Present",
+    "lab": "robotics",
+    "links": {
+      "home": "https://zhaooo1166.github.io/jiahui-zhao.github.io/",
+      "github": "https://github.com/zhaooo1166"
+    }
   }
 ]
