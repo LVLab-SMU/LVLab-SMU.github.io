@@ -320,5 +320,18 @@
       "home": "https://zhaooo1166.github.io/jiahui-zhao.github.io/",
       "github": "https://github.com/zhaooo1166"
     }
+  },
+  {
+    "name": "Weiguang Zhao",
+    "image": "images/people/weiguang-zhao.jpg",
+    "role": "Research Fellow",
+    "roleOrder": 2,
+    "date": "",
+    "lab": "robotics",
+    "links": {
+      "home": "https://weiguangzhao.github.io/",
+      "scholar": "https://scholar.google.com/citations?user=y5mOs1wAAAAJ&hl",
+      "github": "https://github.com/weiguangzhao"
+    }
   }
 ]
