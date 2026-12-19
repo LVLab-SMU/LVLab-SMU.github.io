@@ -107,7 +107,7 @@
   {
     "name": "Zeyi Li",
     "image": "images/people/Zeyi Li.png",
-    "role": "Incoming Ph.D. Student",
+    "role": "Ph.D. Student",
     "roleOrder": 3,
     "date": "2027.01",
     "note": "Co. w. Prof. Zhenkai Liang",
@@ -121,7 +121,7 @@
   {
     "name": "Weize Li",
     "image": "images/people/Weize Li.jpg",
-    "role": "Incoming Ph.D. Student",
+    "role": "Ph.D. Student",
     "roleOrder": 3,
     "date": "2027.01",
     "lab": "robotics",
@@ -161,6 +161,7 @@
   },
   {
     "name": "Hanzhen Zhao",
+    "note": "Co. w. Prof. Anji Liu",
     "image": "images/people/hanzheng zhang.jpg",
     "role": "Ph.D. Student",
     "roleOrder": 3,
@@ -183,7 +184,7 @@
   {
     "name": "Jinbin Bai",
     "image": "images/people/Jinbin Bai.jpg",
-    "role": "Incoming Ph.D. Student",
+    "role": "Ph.D. Student",
     "roleOrder": 3,
     "date": "2027.01",
     "lab": "agi",
@@ -228,6 +229,7 @@
   },
   {
     "name": "Feibo Duan",
+    "note": "w. Prof. Jianshu Zhou",
     "image": "images/people/feibo duan.jpg",
     "role": "Visiting Scholar",
     "roleOrder": 6,
