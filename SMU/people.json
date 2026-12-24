@@ -73,7 +73,11 @@
     "role": "Master Student",
     "roleOrder": 2,
     "date": "2024.08 ~ Present",
-    "links": {}
+    "links": {
+      "home": "https://www.linkedin.com/in/jinyangjack/",
+      "scholar": "https://scholar.google.com/citations?user=OIPXdwkAAAAJ&hl=en",
+      "github": "https://github.com/happyjackdreamer"
+    }
   },
   {
     "name": "Mohammed Nibras Abdulla",
