@@ -1,5 +1,53 @@
 [
   {
+    "year": 2027,
+    "date": "2027",
+    "title": "Pace3D: Controlling Structural Progress in 3D Editing",
+    "authors": "Xinyu Pu, Hongsong Wangc, Zechao Li, Guo-Sen Xie, Jie Gui, Pan Zhou",
+    "venue": "International Conference on Learning Representations (ICLR), 2027",
+    "links": {
+      "paper": "https://openreview.net/forum?id=MJSfLMaLEu"
+    },
+    "displayDate": "2027",
+    "sortDate": "2027-12-31"
+  },
+  {
+    "year": 2027,
+    "date": "2027",
+    "title": "One Learning Rate, Many Positional Steps: Position-Aware RoPE Preconditioning",
+    "authors": "Hanzhen Zhao, Zhisheng Tao, Zhaochen Yu, Liqun Cao, Ah-Hwee Tan, Anji Liu, Shuicheng Yan, Pan Zhou",
+    "venue": "International Conference on Learning Representations (ICLR), 2027",
+    "links": {
+      "paper": "https://openreview.net/forum?id=HJVbGaCfoy"
+    },
+    "displayDate": "2027",
+    "sortDate": "2027-12-31"
+  },
+  {
+    "year": 2027,
+    "date": "2027",
+    "title": "CardioState-JEPA: Delay-Aware Cross-Modal Learning of a Shared Cardiac Representation",
+    "authors": "Hamza Shafiq, Hung Manh Pham, Bin Zhu, Pan Zhou, Jun Hu, Aaqib Saeed",
+    "venue": "Association for the Advancement of Artificial Intelligence (AAAI), 2027",
+    "links": {
+      "paper": "https://hamzashafiq28.github.io/projects/cardiostate-jepa/"
+    },
+    "displayDate": "2027",
+    "sortDate": "2027-12-31"
+  },
+  {
+    "year": 2027,
+    "date": "2027",
+    "title": "Learning ECG Image Representations via Dual Physiology-Aware Alignments",
+    "authors": "Hung Manh Pham, Jialu Tang, Aaqib Saeed, Dong Ma, Bin Zhu, Pan Zhou",
+    "venue": "Association for the Advancement of Artificial Intelligence (AAAI), 2027",
+    "links": {
+      "paper": "https://arxiv.org/abs/2604.01526"
+    },
+    "displayDate": "2027",
+    "sortDate": "2027-12-31"
+  },
+  {
     "year": 2026,
     "date": "2026",
     "title": "Drag as Evidence: Motion-Grounded Latent Recomposition for Drag-Based Editing",

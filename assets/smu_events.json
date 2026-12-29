@@ -1,6 +1,15 @@
 [
   {
     "date": "2026-12",
+    "title": "2 paper are accepted by AAAI 2027 and 2 paper are accepted by ICLR 2027",
+    "summary": "Four papers are accepted: two at ICLR 2027 and two at AAAI 2027, spanning training-free 3D editing, RoPE-aware optimization for faster LLM pretraining, and self-supervised learning from cardiac signals and ECG images.",
+    "link": "https://openreview.net/forum?id=MJSfLMaLEu",
+    "year": 2026,
+    "displayDate": "2026-12",
+    "sortDate": "2026-12-29"
+  },
+  {
+    "date": "2026-12",
     "title": "Welcoming a New Member to Our Team",
     "summary": "We are glad to welcome a new member to our lab: Sơn Phạm join us as a research engineer.",
     "link": "",
