@@ -201,20 +201,6 @@
     "links": {}
   },
   {
-    "name": "Jiawei Liu",
-    "image": "images/people/Jiawei Liu.jpg",
-    "role": "Visiting Prof",
-    "roleOrder": 5,
-    "date": "2025.09~Present",
-    "affiliation": "University of Science and Technology of China",
-    "lab": "agi",
-    "links": {
-      "home": "https://jiaweiliu92.github.io/",
-      "scholar": "https://scholar.google.com/citations?user=sR7Sf2YAAAAJ",
-      "github": "https://github.com/jiaweiliu92"
-    }
-  },
-  {
     "name": "Feibo Duan",
     "note": "w. Prof. Jianshu Zhou",
     "image": "images/people/feibo duan.jpg",
