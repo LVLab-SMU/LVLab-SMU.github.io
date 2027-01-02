@@ -183,24 +183,6 @@
     }
   },
   {
-    "name": "Jialin Zhang",
-    "image": "images/people/Zhangjia Lin.jpeg",
-    "role": "Master Student",
-    "roleOrder": 4,
-    "date": "2025.08~Present",
-    "lab": "agi",
-    "links": {}
-  },
-  {
-    "name": "Haiyue Sun",
-    "image": "images/people/haiyue sun.jpg",
-    "role": "Master Student",
-    "roleOrder": 4,
-    "date": "2025.08~Present",
-    "lab": "agi",
-    "links": {}
-  },
-  {
     "name": "Feibo Duan",
     "note": "w. Prof. Jianshu Zhou",
     "image": "images/people/feibo duan.jpg",
