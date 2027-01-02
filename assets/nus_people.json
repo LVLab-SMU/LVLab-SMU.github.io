@@ -255,34 +255,6 @@
     }
   },
   {
-    "name": "Yao Xiao",
-    "image": "images/people/yao xiao.jpg",
-    "role": "Visiting Student",
-    "roleOrder": 7,
-    "date": "2025.06~Present",
-    "affiliation": "Sun Yat-sen University",
-    "lab": "agi",
-    "links": {
-      "home": "https://coxy7.github.io/",
-      "scholar": "https://scholar.google.com/citations?user=NKKwkGsAAAAJ",
-      "github": "https://github.com/Coxy7"
-    }
-  },
-  {
-    "name": "Jiaqi Zhao",
-    "image": "images/people/jiaqi wang.jpg",
-    "role": "Visiting Student",
-    "roleOrder": 7,
-    "date": "2025.11~Present",
-    "affiliation": "Harbin Institute of Technology Shenzhen",
-    "lab": "agi",
-    "links": {
-      "home": "https://zjq0455.github.io/",
-      "scholar": "https://scholar.google.com/citations?user=lrJ0VWYAAAAJ&hl=zh-CN",
-      "github": "https://github.com/zjq0455"
-    }
-  },
-  {
     "name": "Zihang Liu",
     "image": "images/people/Zihang Liu.jpeg",
     "role": "Remote Collaborator",
