@@ -13,19 +13,6 @@
     }
   },
   {
-    "name": "Yue Liao",
-    "image": "images/people/Yue Liao.jpeg",
-    "role": "Research Fellow",
-    "roleOrder": 2,
-    "date": "2025.04 ~ Present",
-    "lab": "robotics",
-    "links": {
-      "home": "https://liaoyue.net/",
-      "scholar": "https://scholar.google.com/citations?user=mIt-3fEAAAAJ&hl=en",
-      "github": "https://github.com/YueLiao"
-    }
-  },
-  {
     "name": "Chen Gao",
     "image": "images/people/gaochen.jpg",
     "role": "Research Fellow",
